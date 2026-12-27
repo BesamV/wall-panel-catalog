@@ -1,0 +1,601 @@
+id,name,category,price,rating,popularity
+1001,White PVC 1,PVC,270.00,3.6,38
+1002,White 3D PVC 2,3D PVC,430.00,3.8,640
+1003,Silver Brick Foam 3,Brick Foam,150.00,4.7,403
+1004,Sand WPC 4,WPC,890.00,3.8,836
+1005,Sand Solid Wood 5,Solid Wood,1210.00,3.7,779
+1006,White Hexagon Wood 6,Hexagon Wood,610.00,3.8,394
+1007,Graphite Slat Wood 7,Slat Wood,2400.00,3.7,864
+1008,Cream PU Stone 8,PU Stone,1600.00,4.9,972
+1009,White Marble Sheet 9,Marble Sheet,1160.00,4.7,333
+1010,Grey Acoustic 10,Acoustic,1210.00,3.7,972
+1011,Silver PVC 11,PVC,340.00,4.4,497
+1012,Beige 3D PVC 12,3D PVC,320.00,4.3,632
+1013,Cream Brick Foam 13,Brick Foam,150.00,4.9,343
+1014,Brown WPC 14,WPC,510.00,3.2,497
+1015,Graphite Solid Wood 15,Solid Wood,1730.00,4.5,521
+1016,Cream Hexagon Wood 16,Hexagon Wood,530.00,4.1,646
+1017,Black Slat Wood 17,Slat Wood,2090.00,5.0,795
+1018,Beige PU Stone 18,PU Stone,2230.00,4.0,827
+1019,Graphite Marble Sheet 19,Marble Sheet,1450.00,3.1,852
+1020,Sand Acoustic 20,Acoustic,850.00,4.7,21
+1021,White PVC 21,PVC,160.00,5.0,966
+1022,Cream 3D PVC 22,3D PVC,350.00,3.9,900
+1023,Brown Brick Foam 23,Brick Foam,210.00,3.0,173
+1024,Graphite WPC 24,WPC,500.00,4.7,964
+1025,Silver Solid Wood 25,Solid Wood,1690.00,3.8,331
+1026,White Hexagon Wood 26,Hexagon Wood,580.00,4.5,645
+1027,Graphite Slat Wood 27,Slat Wood,2260.00,3.6,534
+1028,Beige PU Stone 28,PU Stone,1670.00,4.1,420
+1029,Cream Marble Sheet 29,Marble Sheet,1960.00,4.8,698
+1030,Sand Acoustic 30,Acoustic,1300.00,4.7,170
+1031,Sand PVC 31,PVC,270.00,3.8,814
+1032,Grey 3D PVC 32,3D PVC,380.00,3.7,917
+1033,Graphite Brick Foam 33,Brick Foam,180.00,3.1,384
+1034,Brown WPC 34,WPC,670.00,3.6,417
+1035,Beige Solid Wood 35,Solid Wood,1440.00,5.0,576
+1036,Graphite Hexagon Wood 36,Hexagon Wood,530.00,3.4,349
+1037,Black Slat Wood 37,Slat Wood,2030.00,3.0,602
+1038,Cream PU Stone 38,PU Stone,1510.00,3.4,870
+1039,Ivory Marble Sheet 39,Marble Sheet,1230.00,3.4,763
+1040,White Acoustic 40,Acoustic,1400.00,5.0,318
+1041,Black PVC 41,PVC,180.00,4.1,489
+1042,Beige 3D PVC 42,3D PVC,440.00,5.0,357
+1043,Silver Brick Foam 43,Brick Foam,150.00,3.2,99
+1044,Ivory WPC 44,WPC,650.00,3.1,64
+1045,Grey Solid Wood 45,Solid Wood,1150.00,4.6,738
+1046,Sand Hexagon Wood 46,Hexagon Wood,430.00,4.4,25
+1047,Black Slat Wood 47,Slat Wood,2000.00,3.0,64
+1048,Grey PU Stone 48,PU Stone,2030.00,4.7,3
+1049,Sand Marble Sheet 49,Marble Sheet,1960.00,3.0,448
+1050,Silver Acoustic 50,Acoustic,650.00,4.0,656
+1051,Silver PVC 51,PVC,290.00,4.8,375
+1052,Silver 3D PVC 52,3D PVC,310.00,4.2,731
+1053,Black Brick Foam 53,Brick Foam,180.00,3.3,56
+1054,Brown WPC 54,WPC,710.00,3.7,224
+1055,Silver Solid Wood 55,Solid Wood,1350.00,3.5,652
+1056,Beige Hexagon Wood 56,Hexagon Wood,470.00,4.3,322
+1057,Graphite Slat Wood 57,Slat Wood,2060.00,4.9,0
+1058,Black PU Stone 58,PU Stone,1490.00,3.3,386
+1059,Brown Marble Sheet 59,Marble Sheet,1920.00,3.6,661
+1060,Cream Acoustic 60,Acoustic,1110.00,4.4,960
+1061,Sand PVC 61,PVC,150.00,3.5,129
+1062,Brown 3D PVC 62,3D PVC,390.00,4.6,714
+1063,White Brick Foam 63,Brick Foam,150.00,3.6,443
+1064,Ivory WPC 64,WPC,660.00,3.0,788
+1065,Silver Solid Wood 65,Solid Wood,1750.00,3.6,33
+1066,Brown Hexagon Wood 66,Hexagon Wood,390.00,4.2,740
+1067,Black Slat Wood 67,Slat Wood,2200.00,5.0,491
+1068,Silver PU Stone 68,PU Stone,2020.00,3.5,486
+1069,Brown Marble Sheet 69,Marble Sheet,1660.00,3.2,682
+1070,Sand Acoustic 70,Acoustic,1360.00,4.8,892
+1071,Cream PVC 71,PVC,200.00,3.9,334
+1072,White 3D PVC 72,3D PVC,240.00,4.6,231
+1073,Beige Brick Foam 73,Brick Foam,180.00,3.0,830
+1074,Silver WPC 74,WPC,890.00,4.1,578
+1075,Graphite Solid Wood 75,Solid Wood,1190.00,4.7,29
+1076,Cream Hexagon Wood 76,Hexagon Wood,430.00,3.3,80
+1077,White Slat Wood 77,Slat Wood,1590.00,3.1,125
+1078,Sand PU Stone 78,PU Stone,1360.00,3.2,212
+1079,Black Marble Sheet 79,Marble Sheet,1190.00,4.4,386
+1080,Beige Acoustic 80,Acoustic,1390.00,4.2,595
+1081,Cream PVC 81,PVC,310.00,3.6,246
+1082,Brown 3D PVC 82,3D PVC,240.00,4.7,907
+1083,Sand Brick Foam 83,Brick Foam,160.00,3.8,448
+1084,Ivory WPC 84,WPC,460.00,4.7,280
+1085,Cream Solid Wood 85,Solid Wood,1490.00,4.3,838
+1086,Silver Hexagon Wood 86,Hexagon Wood,600.00,3.3,446
+1087,Ivory Slat Wood 87,Slat Wood,1760.00,4.6,193
+1088,Silver PU Stone 88,PU Stone,1420.00,3.6,361
+1089,Ivory Marble Sheet 89,Marble Sheet,1410.00,3.6,138
+1090,Sand Acoustic 90,Acoustic,620.00,3.1,600
+1091,Graphite PVC 91,PVC,290.00,3.9,439
+1092,Sand 3D PVC 92,3D PVC,420.00,3.2,591
+1093,Sand Brick Foam 93,Brick Foam,200.00,4.5,25
+1094,Brown WPC 94,WPC,860.00,3.8,839
+1095,Silver Solid Wood 95,Solid Wood,1800.00,4.1,532
+1096,Grey Hexagon Wood 96,Hexagon Wood,380.00,3.3,109
+1097,Grey Slat Wood 97,Slat Wood,2120.00,3.2,121
+1098,Beige PU Stone 98,PU Stone,2360.00,5.0,277
+1099,Brown Marble Sheet 99,Marble Sheet,1250.00,4.0,42
+1100,Cream Acoustic 100,Acoustic,680.00,4.5,349
+1101,Graphite PVC 101,PVC,310.00,4.9,977
+1102,Brown 3D PVC 102,3D PVC,310.00,3.1,698
+1103,White Brick Foam 103,Brick Foam,160.00,4.9,500
+1104,Cream WPC 104,WPC,810.00,3.4,297
+1105,Brown Solid Wood 105,Solid Wood,1800.00,4.3,649
+1106,Silver Hexagon Wood 106,Hexagon Wood,300.00,4.7,438
+1107,Black Slat Wood 107,Slat Wood,2410.00,5.0,9
+1108,Black PU Stone 108,PU Stone,1200.00,4.1,48
+1109,Ivory Marble Sheet 109,Marble Sheet,1600.00,4.6,639
+1110,Silver Acoustic 110,Acoustic,740.00,4.1,805
+1111,Black PVC 111,PVC,320.00,4.5,852
+1112,Black 3D PVC 112,3D PVC,360.00,4.1,336
+1113,Ivory Brick Foam 113,Brick Foam,220.00,3.6,428
+1114,White WPC 114,WPC,550.00,3.5,268
+1115,Black Solid Wood 115,Solid Wood,1280.00,4.6,237
+1116,Ivory Hexagon Wood 116,Hexagon Wood,570.00,4.2,740
+1117,Brown Slat Wood 117,Slat Wood,1680.00,4.2,300
+1118,Silver PU Stone 118,PU Stone,2010.00,4.4,943
+1119,Cream Marble Sheet 119,Marble Sheet,1650.00,4.4,985
+1120,White Acoustic 120,Acoustic,780.00,3.0,517
+1121,Cream PVC 121,PVC,230.00,3.0,298
+1122,White 3D PVC 122,3D PVC,290.00,3.5,873
+1123,Sand Brick Foam 123,Brick Foam,250.00,3.9,296
+1124,Black WPC 124,WPC,830.00,3.1,479
+1125,Black Solid Wood 125,Solid Wood,1120.00,3.4,906
+1126,Graphite Hexagon Wood 126,Hexagon Wood,580.00,3.7,702
+1127,White Slat Wood 127,Slat Wood,1560.00,4.2,660
+1128,Black PU Stone 128,PU Stone,1760.00,4.7,742
+1129,Black Marble Sheet 129,Marble Sheet,1090.00,4.6,843
+1130,Beige Acoustic 130,Acoustic,1270.00,4.8,727
+1131,Brown PVC 131,PVC,250.00,3.5,861
+1132,Ivory 3D PVC 132,3D PVC,240.00,3.5,234
+1133,Brown Brick Foam 133,Brick Foam,240.00,3.0,448
+1134,Grey WPC 134,WPC,730.00,4.3,640
+1135,White Solid Wood 135,Solid Wood,1060.00,3.4,681
+1136,White Hexagon Wood 136,Hexagon Wood,310.00,3.7,212
+1137,White Slat Wood 137,Slat Wood,1590.00,3.0,996
+1138,Brown PU Stone 138,PU Stone,1750.00,3.8,295
+1139,Graphite Marble Sheet 139,Marble Sheet,1330.00,3.8,604
+1140,Black Acoustic 140,Acoustic,1270.00,3.7,875
+1141,Brown PVC 141,PVC,270.00,3.1,267
+1142,Cream 3D PVC 142,3D PVC,310.00,4.8,587
+1143,Cream Brick Foam 143,Brick Foam,180.00,3.0,525
+1144,Beige WPC 144,WPC,560.00,5.0,443
+1145,Black Solid Wood 145,Solid Wood,880.00,3.5,73
+1146,Sand Hexagon Wood 146,Hexagon Wood,560.00,3.0,123
+1147,Black Slat Wood 147,Slat Wood,2600.00,3.3,32
+1148,Sand PU Stone 148,PU Stone,1940.00,3.1,509
+1149,Beige Marble Sheet 149,Marble Sheet,1850.00,4.8,695
+1150,Grey Acoustic 150,Acoustic,1170.00,4.4,190
+1151,Sand PVC 151,PVC,220.00,4.2,651
+1152,Beige 3D PVC 152,3D PVC,450.00,3.0,541
+1153,Brown Brick Foam 153,Brick Foam,140.00,3.2,575
+1154,Graphite WPC 154,WPC,900.00,4.6,247
+1155,Graphite Solid Wood 155,Solid Wood,800.00,4.9,993
+1156,Silver Hexagon Wood 156,Hexagon Wood,340.00,3.9,597
+1157,Cream Slat Wood 157,Slat Wood,1520.00,3.8,617
+1158,Ivory PU Stone 158,PU Stone,1460.00,3.0,238
+1159,Silver Marble Sheet 159,Marble Sheet,1510.00,3.9,892
+1160,Black Acoustic 160,Acoustic,820.00,4.7,357
+1161,Sand PVC 161,PVC,170.00,3.8,637
+1162,Cream 3D PVC 162,3D PVC,250.00,4.1,458
+1163,Brown Brick Foam 163,Brick Foam,160.00,4.6,948
+1164,White WPC 164,WPC,810.00,4.7,590
+1165,Black Solid Wood 165,Solid Wood,1280.00,3.7,99
+1166,Silver Hexagon Wood 166,Hexagon Wood,520.00,3.1,461
+1167,Brown Slat Wood 167,Slat Wood,2570.00,4.8,294
+1168,Cream PU Stone 168,PU Stone,1980.00,3.1,743
+1169,White Marble Sheet 169,Marble Sheet,1640.00,4.6,558
+1170,Brown Acoustic 170,Acoustic,1250.00,3.3,561
+1171,Brown PVC 171,PVC,250.00,3.3,579
+1172,Sand 3D PVC 172,3D PVC,370.00,3.7,97
+1173,Ivory Brick Foam 173,Brick Foam,190.00,3.0,968
+1174,Cream WPC 174,WPC,730.00,4.4,97
+1175,Sand Solid Wood 175,Solid Wood,1620.00,3.8,828
+1176,Beige Hexagon Wood 176,Hexagon Wood,650.00,3.7,764
+1177,Silver Slat Wood 177,Slat Wood,2530.00,3.7,834
+1178,Sand PU Stone 178,PU Stone,2320.00,4.5,747
+1179,Silver Marble Sheet 179,Marble Sheet,1830.00,4.5,600
+1180,Ivory Acoustic 180,Acoustic,1240.00,3.5,340
+1181,Beige PVC 181,PVC,250.00,3.3,860
+1182,Beige 3D PVC 182,3D PVC,320.00,3.3,28
+1183,White Brick Foam 183,Brick Foam,120.00,4.3,990
+1184,Ivory WPC 184,WPC,550.00,3.5,933
+1185,Grey Solid Wood 185,Solid Wood,950.00,3.5,27
+1186,Cream Hexagon Wood 186,Hexagon Wood,400.00,3.6,496
+1187,Silver Slat Wood 187,Slat Wood,2210.00,3.1,800
+1188,Brown PU Stone 188,PU Stone,1730.00,4.7,234
+1189,Sand Marble Sheet 189,Marble Sheet,1660.00,4.9,930
+1190,Silver Acoustic 190,Acoustic,650.00,3.1,738
+1191,Black PVC 191,PVC,320.00,4.3,662
+1192,Graphite 3D PVC 192,3D PVC,240.00,5.0,775
+1193,Silver Brick Foam 193,Brick Foam,160.00,4.4,605
+1194,White WPC 194,WPC,540.00,4.8,327
+1195,Silver Solid Wood 195,Solid Wood,1480.00,4.3,337
+1196,Beige Hexagon Wood 196,Hexagon Wood,460.00,4.2,589
+1197,White Slat Wood 197,Slat Wood,1910.00,4.4,231
+1198,White PU Stone 198,PU Stone,1770.00,3.2,931
+1199,Grey Marble Sheet 199,Marble Sheet,1840.00,3.7,484
+1200,Cream Acoustic 200,Acoustic,940.00,4.8,987
+1201,Beige PVC 201,PVC,280.00,4.2,621
+1202,Ivory 3D PVC 202,3D PVC,320.00,3.2,40
+1203,Sand Brick Foam 203,Brick Foam,190.00,3.3,387
+1204,Graphite WPC 204,WPC,550.00,4.8,702
+1205,Grey Solid Wood 205,Solid Wood,1630.00,3.7,778
+1206,Cream Hexagon Wood 206,Hexagon Wood,590.00,4.7,206
+1207,Beige Slat Wood 207,Slat Wood,2350.00,3.7,409
+1208,Brown PU Stone 208,PU Stone,1990.00,3.1,739
+1209,White Marble Sheet 209,Marble Sheet,1480.00,3.1,735
+1210,Ivory Acoustic 210,Acoustic,740.00,4.9,257
+1211,White PVC 211,PVC,250.00,3.8,360
+1212,Beige 3D PVC 212,3D PVC,380.00,3.5,775
+1213,Black Brick Foam 213,Brick Foam,240.00,3.2,495
+1214,Grey WPC 214,WPC,570.00,4.3,996
+1215,Ivory Solid Wood 215,Solid Wood,940.00,4.0,457
+1216,Graphite Hexagon Wood 216,Hexagon Wood,610.00,3.1,110
+1217,Sand Slat Wood 217,Slat Wood,2050.00,4.9,480
+1218,Cream PU Stone 218,PU Stone,1680.00,3.3,137
+1219,Silver Marble Sheet 219,Marble Sheet,1900.00,3.8,474
+1220,Cream Acoustic 220,Acoustic,1280.00,3.0,640
+1221,Graphite PVC 221,PVC,300.00,3.9,780
+1222,Brown 3D PVC 222,3D PVC,450.00,3.7,794
+1223,Sand Brick Foam 223,Brick Foam,180.00,3.6,803
+1224,Silver WPC 224,WPC,500.00,4.1,84
+1225,Black Solid Wood 225,Solid Wood,1610.00,4.6,243
+1226,Cream Hexagon Wood 226,Hexagon Wood,340.00,4.9,396
+1227,Grey Slat Wood 227,Slat Wood,1550.00,4.2,580
+1228,Graphite PU Stone 228,PU Stone,1340.00,4.2,159
+1229,Cream Marble Sheet 229,Marble Sheet,1840.00,4.2,27
+1230,Brown Acoustic 230,Acoustic,930.00,4.1,121
+1231,Graphite PVC 231,PVC,250.00,5.0,299
+1232,White 3D PVC 232,3D PVC,440.00,3.4,643
+1233,Brown Brick Foam 233,Brick Foam,220.00,3.5,20
+1234,Sand WPC 234,WPC,670.00,4.8,889
+1235,Ivory Solid Wood 235,Solid Wood,990.00,3.8,970
+1236,Brown Hexagon Wood 236,Hexagon Wood,580.00,3.2,148
+1237,Grey Slat Wood 237,Slat Wood,1880.00,4.8,547
+1238,White PU Stone 238,PU Stone,1270.00,3.1,71
+1239,Cream Marble Sheet 239,Marble Sheet,930.00,4.1,567
+1240,Grey Acoustic 240,Acoustic,1060.00,3.2,663
+1241,Cream PVC 241,PVC,190.00,3.2,669
+1242,Black 3D PVC 242,3D PVC,450.00,4.7,959
+1243,Grey Brick Foam 243,Brick Foam,220.00,3.5,813
+1244,Ivory WPC 244,WPC,810.00,4.1,313
+1245,Silver Solid Wood 245,Solid Wood,1630.00,4.1,38
+1246,White Hexagon Wood 246,Hexagon Wood,340.00,3.6,836
+1247,Sand Slat Wood 247,Slat Wood,1740.00,4.1,593
+1248,Brown PU Stone 248,PU Stone,1290.00,4.7,846
+1249,Black Marble Sheet 249,Marble Sheet,1620.00,4.1,560
+1250,Ivory Acoustic 250,Acoustic,1280.00,3.6,257
+1251,Sand PVC 251,PVC,310.00,4.1,196
+1252,White 3D PVC 252,3D PVC,220.00,3.0,672
+1253,Graphite Brick Foam 253,Brick Foam,200.00,3.9,77
+1254,Ivory WPC 254,WPC,890.00,4.2,269
+1255,Sand Solid Wood 255,Solid Wood,1300.00,3.2,666
+1256,Brown Hexagon Wood 256,Hexagon Wood,450.00,4.5,818
+1257,Brown Slat Wood 257,Slat Wood,2140.00,3.9,312
+1258,Cream PU Stone 258,PU Stone,1950.00,3.0,508
+1259,Brown Marble Sheet 259,Marble Sheet,1740.00,3.0,864
+1260,Black Acoustic 260,Acoustic,1070.00,4.8,867
+1261,Brown PVC 261,PVC,180.00,4.1,879
+1262,Black 3D PVC 262,3D PVC,190.00,3.2,354
+1263,Beige Brick Foam 263,Brick Foam,240.00,5.0,738
+1264,Cream WPC 264,WPC,850.00,4.7,345
+1265,Grey Solid Wood 265,Solid Wood,1580.00,4.8,792
+1266,Black Hexagon Wood 266,Hexagon Wood,310.00,4.6,493
+1267,Grey Slat Wood 267,Slat Wood,1920.00,4.4,799
+1268,Beige PU Stone 268,PU Stone,1750.00,4.6,878
+1269,Black Marble Sheet 269,Marble Sheet,950.00,4.1,186
+1270,Beige Acoustic 270,Acoustic,1180.00,5.0,401
+1271,Black PVC 271,PVC,190.00,4.1,670
+1272,Brown 3D PVC 272,3D PVC,330.00,3.0,955
+1273,Ivory Brick Foam 273,Brick Foam,180.00,4.4,431
+1274,Black WPC 274,WPC,770.00,3.0,601
+1275,Grey Solid Wood 275,Solid Wood,1410.00,4.2,262
+1276,Black Hexagon Wood 276,Hexagon Wood,650.00,3.6,842
+1277,Sand Slat Wood 277,Slat Wood,2060.00,4.3,157
+1278,Silver PU Stone 278,PU Stone,1670.00,3.0,907
+1279,Grey Marble Sheet 279,Marble Sheet,1520.00,4.3,821
+1280,Cream Acoustic 280,Acoustic,990.00,4.2,977
+1281,Beige PVC 281,PVC,150.00,5.0,570
+1282,Brown 3D PVC 282,3D PVC,200.00,3.0,916
+1283,Graphite Brick Foam 283,Brick Foam,250.00,4.4,231
+1284,Sand WPC 284,WPC,760.00,3.8,59
+1285,Grey Solid Wood 285,Solid Wood,1380.00,3.9,294
+1286,Brown Hexagon Wood 286,Hexagon Wood,340.00,4.8,556
+1287,Graphite Slat Wood 287,Slat Wood,1840.00,3.7,607
+1288,Cream PU Stone 288,PU Stone,2210.00,4.2,71
+1289,Black Marble Sheet 289,Marble Sheet,1000.00,3.9,879
+1290,Graphite Acoustic 290,Acoustic,950.00,5.0,621
+1291,Ivory PVC 291,PVC,200.00,3.9,117
+1292,Beige 3D PVC 292,3D PVC,300.00,3.2,869
+1293,Silver Brick Foam 293,Brick Foam,150.00,3.9,663
+1294,Graphite WPC 294,WPC,720.00,4.3,94
+1295,Ivory Solid Wood 295,Solid Wood,1260.00,4.5,544
+1296,Brown Hexagon Wood 296,Hexagon Wood,640.00,4.2,549
+1297,Black Slat Wood 297,Slat Wood,1620.00,3.2,672
+1298,Brown PU Stone 298,PU Stone,1440.00,3.0,191
+1299,Beige Marble Sheet 299,Marble Sheet,1530.00,3.5,437
+1300,Ivory Acoustic 300,Acoustic,1170.00,3.8,787
+1301,Cream PVC 301,PVC,330.00,4.5,257
+1302,Silver 3D PVC 302,3D PVC,410.00,3.3,795
+1303,Ivory Brick Foam 303,Brick Foam,150.00,4.4,339
+1304,Graphite WPC 304,WPC,900.00,5.0,108
+1305,Silver Solid Wood 305,Solid Wood,1590.00,5.0,215
+1306,Silver Hexagon Wood 306,Hexagon Wood,580.00,3.6,961
+1307,Graphite Slat Wood 307,Slat Wood,2540.00,3.3,385
+1308,Beige PU Stone 308,PU Stone,1520.00,3.1,359
+1309,Sand Marble Sheet 309,Marble Sheet,1440.00,3.5,711
+1310,Sand Acoustic 310,Acoustic,1400.00,4.3,682
+1311,Brown PVC 311,PVC,250.00,3.5,176
+1312,Ivory 3D PVC 312,3D PVC,440.00,4.9,297
+1313,Ivory Brick Foam 313,Brick Foam,250.00,3.5,911
+1314,Brown WPC 314,WPC,620.00,4.2,28
+1315,Cream Solid Wood 315,Solid Wood,1310.00,4.1,492
+1316,Black Hexagon Wood 316,Hexagon Wood,590.00,3.6,292
+1317,Graphite Slat Wood 317,Slat Wood,2240.00,3.0,855
+1318,Brown PU Stone 318,PU Stone,2220.00,4.2,221
+1319,Sand Marble Sheet 319,Marble Sheet,1020.00,4.8,717
+1320,White Acoustic 320,Acoustic,690.00,3.5,462
+1321,Brown PVC 321,PVC,250.00,3.8,809
+1322,Grey 3D PVC 322,3D PVC,180.00,3.6,6
+1323,White Brick Foam 323,Brick Foam,130.00,4.7,504
+1324,Grey WPC 324,WPC,710.00,3.5,879
+1325,White Solid Wood 325,Solid Wood,1270.00,3.6,999
+1326,Black Hexagon Wood 326,Hexagon Wood,370.00,3.6,38
+1327,Cream Slat Wood 327,Slat Wood,2400.00,3.1,704
+1328,Grey PU Stone 328,PU Stone,1440.00,4.8,489
+1329,Silver Marble Sheet 329,Marble Sheet,1530.00,4.1,199
+1330,Cream Acoustic 330,Acoustic,910.00,4.2,159
+1331,Ivory PVC 331,PVC,200.00,4.8,200
+1332,Brown 3D PVC 332,3D PVC,450.00,3.5,973
+1333,Sand Brick Foam 333,Brick Foam,140.00,4.0,918
+1334,Silver WPC 334,WPC,830.00,4.0,554
+1335,Graphite Solid Wood 335,Solid Wood,1220.00,3.7,105
+1336,White Hexagon Wood 336,Hexagon Wood,590.00,3.4,345
+1337,Sand Slat Wood 337,Slat Wood,2330.00,4.8,412
+1338,Black PU Stone 338,PU Stone,1210.00,4.8,792
+1339,Black Marble Sheet 339,Marble Sheet,1870.00,3.9,885
+1340,Cream Acoustic 340,Acoustic,920.00,4.5,856
+1341,Sand PVC 341,PVC,310.00,4.8,323
+1342,Silver 3D PVC 342,3D PVC,440.00,4.0,468
+1343,Graphite Brick Foam 343,Brick Foam,120.00,4.4,871
+1344,Graphite WPC 344,WPC,480.00,3.6,582
+1345,Silver Solid Wood 345,Solid Wood,700.00,3.2,120
+1346,Sand Hexagon Wood 346,Hexagon Wood,480.00,4.6,948
+1347,Cream Slat Wood 347,Slat Wood,1650.00,4.5,199
+1348,Graphite PU Stone 348,PU Stone,1490.00,4.1,714
+1349,Cream Marble Sheet 349,Marble Sheet,1300.00,4.0,348
+1350,Cream Acoustic 350,Acoustic,1290.00,4.9,897
+1351,White PVC 351,PVC,150.00,4.1,316
+1352,Ivory 3D PVC 352,3D PVC,240.00,3.5,152
+1353,Silver Brick Foam 353,Brick Foam,230.00,3.9,872
+1354,Ivory WPC 354,WPC,730.00,3.1,584
+1355,Ivory Solid Wood 355,Solid Wood,1480.00,4.3,81
+1356,White Hexagon Wood 356,Hexagon Wood,370.00,3.7,421
+1357,White Slat Wood 357,Slat Wood,2280.00,3.4,211
+1358,Beige PU Stone 358,PU Stone,2170.00,4.9,869
+1359,Sand Marble Sheet 359,Marble Sheet,1310.00,3.9,172
+1360,Silver Acoustic 360,Acoustic,940.00,3.2,819
+1361,Grey PVC 361,PVC,220.00,3.8,527
+1362,White 3D PVC 362,3D PVC,340.00,3.9,983
+1363,Sand Brick Foam 363,Brick Foam,180.00,4.8,335
+1364,Silver WPC 364,WPC,530.00,3.2,451
+1365,Black Solid Wood 365,Solid Wood,1250.00,4.3,958
+1366,White Hexagon Wood 366,Hexagon Wood,420.00,4.2,471
+1367,Silver Slat Wood 367,Slat Wood,2420.00,3.4,665
+1368,Ivory PU Stone 368,PU Stone,1820.00,3.3,803
+1369,Grey Marble Sheet 369,Marble Sheet,920.00,3.7,28
+1370,Silver Acoustic 370,Acoustic,960.00,4.2,858
+1371,White PVC 371,PVC,190.00,4.5,57
+1372,Graphite 3D PVC 372,3D PVC,270.00,4.8,650
+1373,Cream Brick Foam 373,Brick Foam,250.00,3.1,793
+1374,Ivory WPC 374,WPC,670.00,5.0,912
+1375,Black Solid Wood 375,Solid Wood,1320.00,4.4,571
+1376,Sand Hexagon Wood 376,Hexagon Wood,360.00,3.7,780
+1377,Grey Slat Wood 377,Slat Wood,1910.00,5.0,817
+1378,Beige PU Stone 378,PU Stone,1240.00,3.1,554
+1379,White Marble Sheet 379,Marble Sheet,1720.00,4.5,60
+1380,Grey Acoustic 380,Acoustic,670.00,3.5,269
+1381,Graphite PVC 381,PVC,180.00,4.0,87
+1382,White 3D PVC 382,3D PVC,310.00,4.2,300
+1383,Cream Brick Foam 383,Brick Foam,190.00,3.8,62
+1384,Silver WPC 384,WPC,730.00,3.6,430
+1385,Silver Solid Wood 385,Solid Wood,1000.00,3.3,790
+1386,Brown Hexagon Wood 386,Hexagon Wood,400.00,4.3,185
+1387,Beige Slat Wood 387,Slat Wood,1850.00,4.6,436
+1388,Beige PU Stone 388,PU Stone,1530.00,3.2,175
+1389,White Marble Sheet 389,Marble Sheet,1330.00,4.0,277
+1390,White Acoustic 390,Acoustic,1000.00,4.6,720
+1391,Sand PVC 391,PVC,300.00,3.3,54
+1392,Brown 3D PVC 392,3D PVC,300.00,3.6,886
+1393,Sand Brick Foam 393,Brick Foam,120.00,3.8,831
+1394,Beige WPC 394,WPC,640.00,4.9,686
+1395,Graphite Solid Wood 395,Solid Wood,1610.00,4.1,824
+1396,Black Hexagon Wood 396,Hexagon Wood,580.00,4.8,423
+1397,Grey Slat Wood 397,Slat Wood,2470.00,4.4,604
+1398,Beige PU Stone 398,PU Stone,1480.00,3.4,335
+1399,Black Marble Sheet 399,Marble Sheet,1740.00,3.9,607
+1400,Sand Acoustic 400,Acoustic,1140.00,3.5,948
+1401,Sand PVC 401,PVC,270.00,4.7,806
+1402,Cream 3D PVC 402,3D PVC,410.00,4.0,741
+1403,Grey Brick Foam 403,Brick Foam,240.00,3.5,449
+1404,Grey WPC 404,WPC,630.00,4.0,658
+1405,Ivory Solid Wood 405,Solid Wood,1230.00,3.7,904
+1406,Cream Hexagon Wood 406,Hexagon Wood,550.00,3.3,716
+1407,Brown Slat Wood 407,Slat Wood,2200.00,4.7,650
+1408,Ivory PU Stone 408,PU Stone,1830.00,4.8,43
+1409,Ivory Marble Sheet 409,Marble Sheet,1260.00,3.9,975
+1410,Black Acoustic 410,Acoustic,660.00,4.0,696
+1411,Graphite PVC 411,PVC,200.00,3.9,384
+1412,Sand 3D PVC 412,3D PVC,250.00,3.9,670
+1413,Silver Brick Foam 413,Brick Foam,140.00,4.4,223
+1414,Black WPC 414,WPC,850.00,4.3,436
+1415,Grey Solid Wood 415,Solid Wood,1380.00,3.9,64
+1416,Cream Hexagon Wood 416,Hexagon Wood,470.00,3.0,279
+1417,Ivory Slat Wood 417,Slat Wood,2250.00,3.9,174
+1418,Cream PU Stone 418,PU Stone,1430.00,4.1,204
+1419,Graphite Marble Sheet 419,Marble Sheet,1040.00,3.6,960
+1420,White Acoustic 420,Acoustic,1280.00,3.9,860
+1421,Ivory PVC 421,PVC,350.00,4.8,413
+1422,Sand 3D PVC 422,3D PVC,340.00,3.9,5
+1423,Black Brick Foam 423,Brick Foam,190.00,3.3,271
+1424,Graphite WPC 424,WPC,720.00,4.3,681
+1425,Grey Solid Wood 425,Solid Wood,1350.00,3.6,813
+1426,White Hexagon Wood 426,Hexagon Wood,380.00,3.1,309
+1427,Graphite Slat Wood 427,Slat Wood,1940.00,5.0,424
+1428,White PU Stone 428,PU Stone,2170.00,3.3,609
+1429,Cream Marble Sheet 429,Marble Sheet,940.00,4.4,250
+1430,Ivory Acoustic 430,Acoustic,660.00,4.0,269
+1431,Ivory PVC 431,PVC,310.00,4.5,454
+1432,Grey 3D PVC 432,3D PVC,450.00,4.5,76
+1433,Brown Brick Foam 433,Brick Foam,140.00,3.1,940
+1434,Ivory WPC 434,WPC,640.00,3.3,563
+1435,Grey Solid Wood 435,Solid Wood,1670.00,4.0,420
+1436,Beige Hexagon Wood 436,Hexagon Wood,630.00,3.3,965
+1437,Beige Slat Wood 437,Slat Wood,2070.00,4.4,459
+1438,White PU Stone 438,PU Stone,1890.00,3.1,834
+1439,Brown Marble Sheet 439,Marble Sheet,1590.00,3.8,299
+1440,Cream Acoustic 440,Acoustic,1010.00,5.0,615
+1441,Sand PVC 441,PVC,180.00,3.0,801
+1442,Cream 3D PVC 442,3D PVC,180.00,3.2,211
+1443,Ivory Brick Foam 443,Brick Foam,190.00,4.7,569
+1444,Brown WPC 444,WPC,780.00,4.6,450
+1445,Sand Solid Wood 445,Solid Wood,910.00,3.8,852
+1446,Black Hexagon Wood 446,Hexagon Wood,600.00,5.0,998
+1447,Cream Slat Wood 447,Slat Wood,1630.00,4.0,609
+1448,Brown PU Stone 448,PU Stone,2090.00,4.7,410
+1449,Grey Marble Sheet 449,Marble Sheet,1960.00,3.7,115
+1450,Graphite Acoustic 450,Acoustic,760.00,4.6,481
+1451,Brown PVC 451,PVC,290.00,3.0,340
+1452,Graphite 3D PVC 452,3D PVC,380.00,4.1,184
+1453,Beige Brick Foam 453,Brick Foam,210.00,4.9,90
+1454,Brown WPC 454,WPC,830.00,3.8,744
+1455,White Solid Wood 455,Solid Wood,1780.00,4.6,112
+1456,Beige Hexagon Wood 456,Hexagon Wood,390.00,3.9,796
+1457,Brown Slat Wood 457,Slat Wood,2380.00,3.5,349
+1458,Sand PU Stone 458,PU Stone,1640.00,4.8,862
+1459,Cream Marble Sheet 459,Marble Sheet,1570.00,4.5,536
+1460,Cream Acoustic 460,Acoustic,890.00,3.1,62
+1461,Brown PVC 461,PVC,300.00,4.0,327
+1462,Grey 3D PVC 462,3D PVC,180.00,3.3,922
+1463,White Brick Foam 463,Brick Foam,210.00,4.3,226
+1464,Beige WPC 464,WPC,620.00,3.9,32
+1465,Cream Solid Wood 465,Solid Wood,1760.00,4.1,340
+1466,Grey Hexagon Wood 466,Hexagon Wood,630.00,4.6,562
+1467,Grey Slat Wood 467,Slat Wood,2060.00,3.7,873
+1468,Grey PU Stone 468,PU Stone,1850.00,5.0,163
+1469,Silver Marble Sheet 469,Marble Sheet,1650.00,3.8,154
+1470,Sand Acoustic 470,Acoustic,810.00,3.3,495
+1471,Beige PVC 471,PVC,220.00,3.9,189
+1472,Ivory 3D PVC 472,3D PVC,450.00,4.3,778
+1473,Black Brick Foam 473,Brick Foam,170.00,4.4,464
+1474,Ivory WPC 474,WPC,620.00,3.7,269
+1475,Graphite Solid Wood 475,Solid Wood,1260.00,4.8,382
+1476,Silver Hexagon Wood 476,Hexagon Wood,350.00,3.6,132
+1477,White Slat Wood 477,Slat Wood,2000.00,4.3,367
+1478,Brown PU Stone 478,PU Stone,1570.00,3.3,494
+1479,Ivory Marble Sheet 479,Marble Sheet,1550.00,4.5,346
+1480,Black Acoustic 480,Acoustic,1080.00,3.2,144
+1481,Cream PVC 481,PVC,260.00,4.6,127
+1482,Grey 3D PVC 482,3D PVC,210.00,3.9,637
+1483,Brown Brick Foam 483,Brick Foam,230.00,3.7,437
+1484,Ivory WPC 484,WPC,720.00,3.4,502
+1485,Grey Solid Wood 485,Solid Wood,780.00,4.7,931
+1486,Graphite Hexagon Wood 486,Hexagon Wood,410.00,3.9,830
+1487,Beige Slat Wood 487,Slat Wood,2340.00,4.4,354
+1488,Brown PU Stone 488,PU Stone,1270.00,4.7,620
+1489,Grey Marble Sheet 489,Marble Sheet,1210.00,3.9,826
+1490,Grey Acoustic 490,Acoustic,630.00,4.9,277
+1491,Silver PVC 491,PVC,250.00,4.5,870
+1492,Grey 3D PVC 492,3D PVC,390.00,4.8,200
+1493,Black Brick Foam 493,Brick Foam,250.00,3.1,32
+1494,Brown WPC 494,WPC,540.00,3.9,497
+1495,Sand Solid Wood 495,Solid Wood,950.00,4.2,481
+1496,Ivory Hexagon Wood 496,Hexagon Wood,640.00,3.4,336
+1497,Grey Slat Wood 497,Slat Wood,1820.00,4.2,290
+1498,Grey PU Stone 498,PU Stone,2390.00,4.6,731
+1499,Silver Marble Sheet 499,Marble Sheet,1300.00,3.7,985
+1500,Graphite Acoustic 500,Acoustic,950.00,4.9,622
+1501,White PVC 501,PVC,290.00,4.5,620
+1502,Sand 3D PVC 502,3D PVC,300.00,4.7,784
+1503,Grey Brick Foam 503,Brick Foam,130.00,3.9,720
+1504,Black WPC 504,WPC,680.00,3.9,508
+1505,Graphite Solid Wood 505,Solid Wood,1520.00,4.7,656
+1506,White Hexagon Wood 506,Hexagon Wood,420.00,4.4,871
+1507,White Slat Wood 507,Slat Wood,1890.00,4.8,666
+1508,Sand PU Stone 508,PU Stone,1690.00,4.9,665
+1509,White Marble Sheet 509,Marble Sheet,1000.00,3.4,783
+1510,Black Acoustic 510,Acoustic,1070.00,3.0,970
+1511,Silver PVC 511,PVC,310.00,4.3,707
+1512,Silver 3D PVC 512,3D PVC,270.00,4.4,369
+1513,Cream Brick Foam 513,Brick Foam,240.00,5.0,805
+1514,Sand WPC 514,WPC,780.00,3.0,650
+1515,Black Solid Wood 515,Solid Wood,1540.00,4.8,630
+1516,Graphite Hexagon Wood 516,Hexagon Wood,340.00,4.4,760
+1517,Silver Slat Wood 517,Slat Wood,1860.00,3.1,271
+1518,Grey PU Stone 518,PU Stone,1480.00,4.4,991
+1519,Beige Marble Sheet 519,Marble Sheet,1980.00,4.8,918
+1520,Silver Acoustic 520,Acoustic,680.00,3.0,435
+1521,Beige PVC 521,PVC,320.00,4.0,23
+1522,Cream 3D PVC 522,3D PVC,430.00,4.5,994
+1523,Grey Brick Foam 523,Brick Foam,240.00,4.0,382
+1524,Sand WPC 524,WPC,880.00,4.8,829
+1525,Ivory Solid Wood 525,Solid Wood,1190.00,4.5,755
+1526,White Hexagon Wood 526,Hexagon Wood,470.00,4.5,400
+1527,Graphite Slat Wood 527,Slat Wood,2520.00,3.9,493
+1528,Ivory PU Stone 528,PU Stone,2150.00,4.2,963
+1529,Grey Marble Sheet 529,Marble Sheet,1020.00,4.3,624
+1530,Brown Acoustic 530,Acoustic,810.00,3.7,404
+1531,Graphite PVC 531,PVC,270.00,4.4,77
+1532,Silver 3D PVC 532,3D PVC,310.00,5.0,365
+1533,Sand Brick Foam 533,Brick Foam,200.00,4.3,289
+1534,Grey WPC 534,WPC,650.00,4.9,213
+1535,Grey Solid Wood 535,Solid Wood,1610.00,3.3,750
+1536,Beige Hexagon Wood 536,Hexagon Wood,630.00,3.0,737
+1537,Sand Slat Wood 537,Slat Wood,1830.00,4.4,869
+1538,Beige PU Stone 538,PU Stone,1420.00,3.7,565
+1539,Beige Marble Sheet 539,Marble Sheet,1310.00,3.6,235
+1540,Grey Acoustic 540,Acoustic,870.00,4.0,825
+1541,Brown PVC 541,PVC,210.00,3.0,632
+1542,Beige 3D PVC 542,3D PVC,220.00,4.0,261
+1543,Grey Brick Foam 543,Brick Foam,120.00,4.9,707
+1544,Brown WPC 544,WPC,450.00,4.1,493
+1545,Ivory Solid Wood 545,Solid Wood,780.00,3.6,387
+1546,Brown Hexagon Wood 546,Hexagon Wood,440.00,4.0,193
+1547,Grey Slat Wood 547,Slat Wood,2460.00,4.8,928
+1548,Sand PU Stone 548,PU Stone,1940.00,3.9,698
+1549,Silver Marble Sheet 549,Marble Sheet,2000.00,3.0,274
+1550,Grey Acoustic 550,Acoustic,1350.00,3.2,739
+1551,Beige PVC 551,PVC,340.00,3.4,499
+1552,Black 3D PVC 552,3D PVC,180.00,4.7,924
+1553,Brown Brick Foam 553,Brick Foam,250.00,4.4,384
+1554,Black WPC 554,WPC,610.00,3.2,594
+1555,Grey Solid Wood 555,Solid Wood,1060.00,3.2,557
+1556,Grey Hexagon Wood 556,Hexagon Wood,530.00,4.0,265
+1557,Ivory Slat Wood 557,Slat Wood,2140.00,4.6,942
+1558,Grey PU Stone 558,PU Stone,1350.00,3.6,739
+1559,Brown Marble Sheet 559,Marble Sheet,1830.00,3.3,604
+1560,Grey Acoustic 560,Acoustic,1080.00,4.5,548
+1561,Cream PVC 561,PVC,160.00,3.3,771
+1562,Sand 3D PVC 562,3D PVC,430.00,3.7,512
+1563,Brown Brick Foam 563,Brick Foam,140.00,4.4,732
+1564,Black WPC 564,WPC,550.00,3.8,483
+1565,Sand Solid Wood 565,Solid Wood,1420.00,3.4,62
+1566,Ivory Hexagon Wood 566,Hexagon Wood,580.00,4.0,752
+1567,Sand Slat Wood 567,Slat Wood,2240.00,4.9,641
+1568,Beige PU Stone 568,PU Stone,1870.00,3.1,306
+1569,Silver Marble Sheet 569,Marble Sheet,1420.00,3.6,961
+1570,Brown Acoustic 570,Acoustic,790.00,3.2,342
+1571,Ivory PVC 571,PVC,340.00,4.4,57
+1572,Brown 3D PVC 572,3D PVC,260.00,3.2,798
+1573,Grey Brick Foam 573,Brick Foam,220.00,3.5,218
+1574,Silver WPC 574,WPC,730.00,5.0,966
+1575,Silver Solid Wood 575,Solid Wood,1300.00,4.0,674
+1576,Graphite Hexagon Wood 576,Hexagon Wood,350.00,3.3,94
+1577,Silver Slat Wood 577,Slat Wood,2260.00,3.0,730
+1578,Silver PU Stone 578,PU Stone,2210.00,3.8,831
+1579,Cream Marble Sheet 579,Marble Sheet,1800.00,3.8,841
+1580,Brown Acoustic 580,Acoustic,650.00,4.5,564
+1581,Silver PVC 581,PVC,240.00,4.9,346
+1582,Silver 3D PVC 582,3D PVC,350.00,4.0,952
+1583,Graphite Brick Foam 583,Brick Foam,180.00,4.0,162
+1584,Brown WPC 584,WPC,650.00,3.5,120
+1585,Grey Solid Wood 585,Solid Wood,1460.00,4.8,728
+1586,White Hexagon Wood 586,Hexagon Wood,400.00,4.0,147
+1587,Grey Slat Wood 587,Slat Wood,1590.00,3.0,350
+1588,White PU Stone 588,PU Stone,1320.00,5.0,366
+1589,Cream Marble Sheet 589,Marble Sheet,1120.00,4.0,762
+1590,Black Acoustic 590,Acoustic,1350.00,4.7,668
+1591,Brown PVC 591,PVC,310.00,4.2,96
+1592,Beige 3D PVC 592,3D PVC,310.00,3.3,645
+1593,Graphite Brick Foam 593,Brick Foam,160.00,3.7,625
+1594,Silver WPC 594,WPC,550.00,4.5,929
+1595,Beige Solid Wood 595,Solid Wood,1320.00,3.9,442
+1596,Grey Hexagon Wood 596,Hexagon Wood,390.00,4.6,948
+1597,Grey Slat Wood 597,Slat Wood,2410.00,4.3,865
+1598,Ivory PU Stone 598,PU Stone,1770.00,4.6,707
+1599,Ivory Marble Sheet 599,Marble Sheet,1730.00,4.4,816
+1600,Silver Acoustic 600,Acoustic,1270.00,4.9,237
