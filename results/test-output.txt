@@ -1,0 +1,74 @@
+
+Add and search
+  PASS  search by ID finds the product
+  PASS  search by name ignores upper and lower case
+  PASS  unknown ID gives an error
+  PASS  unknown name gives an error
+
+Duplicate keys
+  PASS  same ID is rejected
+  PASS  same name is rejected
+  PASS  the catalog did not change
+
+Invalid input
+  PASS  price 0 is rejected
+  PASS  rating 6 is rejected
+  PASS  empty name is rejected
+  PASS  negative popularity is rejected
+  PASS  comma in a name is rejected
+
+Update
+  PASS  new name is found
+  PASS  old name is gone
+  PASS  price order is updated
+  PASS  size stays the same
+  PASS  name of another product is rejected
+
+Remove
+  PASS  size goes down
+  PASS  removed product is not found
+  PASS  removed product leaves the price filter
+  PASS  removed product leaves the search report
+  PASS  removing it again gives an error
+
+Filter by category and price
+  PASS  both limits are included
+  PASS  category is applied
+  PASS  empty range gives an empty list
+  PASS  lowest above highest gives an error
+
+Own merge sort
+  PASS  empty list
+  PASS  duplicates
+  PASS  high to low
+  PASS  10000 random numbers match Java's sort
+  PASS  products sorted by popularity
+
+Priority queue lists
+  PASS  highest rated
+  PASS  most popular
+  PASS  cheapest
+  PASS  most expensive
+  PASS  asking for more than exists returns all
+  PASS  asking for 0 returns nothing
+
+Search counting
+  PASS  counts are correct
+  PASS  most searched comes first
+  PASS  unsearched products are not listed
+
+Empty catalog
+  PASS  no products in lists
+  PASS  filter returns nothing
+  PASS  search gives an error
+
+File with mistakes
+  PASS  good lines are loaded
+  PASS  bad lines are reported
+
+Different dataset sizes
+  PASS  500 products are stored and found
+  PASS  5000 products are stored and found
+  PASS  50000 products are stored and found
+
+Passed: 48   Failed: 0

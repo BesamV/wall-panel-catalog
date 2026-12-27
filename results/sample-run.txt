@@ -1,0 +1,206 @@
+Loaded 600 products from data/panels.csv
+
+===== Wall Panel Catalog (600 products) =====
+ 1. Add a product
+ 2. Update a product
+ 3. Remove a product
+ 4. Search by ID
+ 5. Search by name
+ 6. Filter by category and price
+ 7. Sort products
+ 8. Highest rated
+ 9. Most popular
+10. Cheapest and most expensive
+11. Most searched products
+12. Save the catalog
+ 0. Exit
+Choose: 4
+Product ID: 1004
+#1004  Sand WPC 4                     WPC                890 MKD   rating 3.8   popularity 836
+
+Press Enter to continue...
+
+===== Wall Panel Catalog (600 products) =====
+ 1. Add a product
+ 2. Update a product
+ 3. Remove a product
+ 4. Search by ID
+ 5. Search by name
+ 6. Filter by category and price
+ 7. Sort products
+ 8. Highest rated
+ 9. Most popular
+10. Cheapest and most expensive
+11. Most searched products
+12. Save the catalog
+ 0. Exit
+Choose: 5
+Full name: white pvc 1
+#1001  White PVC 1                    PVC                270 MKD   rating 3.6   popularity 38
+
+Press Enter to continue...
+
+===== Wall Panel Catalog (600 products) =====
+ 1. Add a product
+ 2. Update a product
+ 3. Remove a product
+ 4. Search by ID
+ 5. Search by name
+ 6. Filter by category and price
+ 7. Sort products
+ 8. Highest rated
+ 9. Most popular
+10. Cheapest and most expensive
+11. Most searched products
+12. Save the catalog
+ 0. Exit
+Choose: 4
+Product ID: 9999
+Error: There is no product with ID 9999.
+
+Press Enter to continue...
+
+===== Wall Panel Catalog (600 products) =====
+ 1. Add a product
+ 2. Update a product
+ 3. Remove a product
+ 4. Search by ID
+ 5. Search by name
+ 6. Filter by category and price
+ 7. Sort products
+ 8. Highest rated
+ 9. Most popular
+10. Cheapest and most expensive
+11. Most searched products
+12. Save the catalog
+ 0. Exit
+Choose: 6
+Categories:
+  3D PVC (60)
+  Acoustic (60)
+  Brick Foam (60)
+  Hexagon Wood (60)
+  Marble Sheet (60)
+  PU Stone (60)
+  PVC (60)
+  Slat Wood (60)
+  Solid Wood (60)
+  WPC (60)
+Category (Enter for all): PU Stone
+Lowest price: 1200
+Highest price: 1400
+How many to show: 5
+#1108  Black PU Stone 108             PU Stone          1200 MKD   rating 4.1   popularity 48
+#1338  Black PU Stone 338             PU Stone          1210 MKD   rating 4.8   popularity 792
+#1378  Beige PU Stone 378             PU Stone          1240 MKD   rating 3.1   popularity 554
+#1238  White PU Stone 238             PU Stone          1270 MKD   rating 3.1   popularity 71
+#1488  Brown PU Stone 488             PU Stone          1270 MKD   rating 4.7   popularity 620
+Showing 5 of 10.
+
+Press Enter to continue...
+
+===== Wall Panel Catalog (600 products) =====
+ 1. Add a product
+ 2. Update a product
+ 3. Remove a product
+ 4. Search by ID
+ 5. Search by name
+ 6. Filter by category and price
+ 7. Sort products
+ 8. Highest rated
+ 9. Most popular
+10. Cheapest and most expensive
+11. Most searched products
+12. Save the catalog
+ 0. Exit
+Choose: 7
+Sort by 1) price  2) rating  3) popularity: 2
+Order 1) low to high  2) high to low: 2
+How many to show: 5
+#1446  Black Hexagon Wood 446         Hexagon Wood       600 MKD   rating 5.0   popularity 998
+#1021  White PVC 21                   PVC                160 MKD   rating 5.0   popularity 966
+#1574  Silver WPC 574                 WPC                730 MKD   rating 5.0   popularity 966
+#1374  Ivory WPC 374                  WPC                670 MKD   rating 5.0   popularity 912
+#1377  Grey Slat Wood 377             Slat Wood         1910 MKD   rating 5.0   popularity 817
+Showing 5 of 600.
+
+Press Enter to continue...
+
+===== Wall Panel Catalog (600 products) =====
+ 1. Add a product
+ 2. Update a product
+ 3. Remove a product
+ 4. Search by ID
+ 5. Search by name
+ 6. Filter by category and price
+ 7. Sort products
+ 8. Highest rated
+ 9. Most popular
+10. Cheapest and most expensive
+11. Most searched products
+12. Save the catalog
+ 0. Exit
+Choose: 10
+--- Cheapest ---
+#1183  White Brick Foam 183           Brick Foam         120 MKD   rating 4.3   popularity 990
+#1343  Graphite Brick Foam 343        Brick Foam         120 MKD   rating 4.4   popularity 871
+#1543  Grey Brick Foam 543            Brick Foam         120 MKD   rating 4.9   popularity 707
+#1393  Sand Brick Foam 393            Brick Foam         120 MKD   rating 3.8   popularity 831
+#1323  White Brick Foam 323           Brick Foam         130 MKD   rating 4.7   popularity 504
+#1503  Grey Brick Foam 503            Brick Foam         130 MKD   rating 3.9   popularity 720
+#1333  Sand Brick Foam 333            Brick Foam         140 MKD   rating 4.0   popularity 918
+#1413  Silver Brick Foam 413          Brick Foam         140 MKD   rating 4.4   popularity 223
+#1433  Brown Brick Foam 433           Brick Foam         140 MKD   rating 3.1   popularity 940
+#1563  Brown Brick Foam 563           Brick Foam         140 MKD   rating 4.4   popularity 732
+Showing 10 of 10.
+--- Most expensive ---
+#1147  Black Slat Wood 147            Slat Wood         2600 MKD   rating 3.3   popularity 32
+#1167  Brown Slat Wood 167            Slat Wood         2570 MKD   rating 4.8   popularity 294
+#1307  Graphite Slat Wood 307         Slat Wood         2540 MKD   rating 3.3   popularity 385
+#1177  Silver Slat Wood 177           Slat Wood         2530 MKD   rating 3.7   popularity 834
+#1527  Graphite Slat Wood 527         Slat Wood         2520 MKD   rating 3.9   popularity 493
+#1397  Grey Slat Wood 397             Slat Wood         2470 MKD   rating 4.4   popularity 604
+#1547  Grey Slat Wood 547             Slat Wood         2460 MKD   rating 4.8   popularity 928
+#1367  Silver Slat Wood 367           Slat Wood         2420 MKD   rating 3.4   popularity 665
+#1107  Black Slat Wood 107            Slat Wood         2410 MKD   rating 5.0   popularity 9
+#1597  Grey Slat Wood 597             Slat Wood         2410 MKD   rating 4.3   popularity 865
+Showing 10 of 10.
+
+Press Enter to continue...
+
+===== Wall Panel Catalog (600 products) =====
+ 1. Add a product
+ 2. Update a product
+ 3. Remove a product
+ 4. Search by ID
+ 5. Search by name
+ 6. Filter by category and price
+ 7. Sort products
+ 8. Highest rated
+ 9. Most popular
+10. Cheapest and most expensive
+11. Most searched products
+12. Save the catalog
+ 0. Exit
+Choose: 11
+Searches: 1   #1001  White PVC 1                    PVC                270 MKD   rating 3.6   popularity 38
+Searches: 1   #1004  Sand WPC 4                     WPC                890 MKD   rating 3.8   popularity 836
+
+Press Enter to continue...
+
+===== Wall Panel Catalog (600 products) =====
+ 1. Add a product
+ 2. Update a product
+ 3. Remove a product
+ 4. Search by ID
+ 5. Search by name
+ 6. Filter by category and price
+ 7. Sort products
+ 8. Highest rated
+ 9. Most popular
+10. Cheapest and most expensive
+11. Most searched products
+12. Save the catalog
+ 0. Exit
+Choose: 0
+Goodbye!
